@@ -1,0 +1,50 @@
+{
+  "instance_id": "pole05-07ee7df93",
+  "name": "relay",
+  "runtime_status": "COMPLETED",
+  "created_at": "2026-12-27 15:38:22.128759",
+  "last_updated_at": "2026-12-27 15:38:22.301539",
+  "serialized_custom_status": null,
+  "input": {
+    "planId": "PLAN-24",
+    "districts": [
+      {
+        "district": "north-ridge",
+        "households": 120
+      },
+      {
+        "district": "glacier-bay",
+        "households": 75
+      },
+      {
+        "district": "aurora-flats",
+        "households": 210
+      }
+    ]
+  },
+  "output": {
+    "planId": "PLAN-24",
+    "districts": [
+      {
+        "district": "north-ridge",
+        "households": 120,
+        "sleighLoads": 3,
+        "manifestId": "MAN-north-ridge"
+      },
+      {
+        "district": "glacier-bay",
+        "households": 75,
+        "sleighLoads": 2,
+        "manifestId": "MAN-glacier-bay"
+      },
+      {
+        "district": "aurora-flats",
+        "households": 210,
+        "sleighLoads": 5,
+        "manifestId": "MAN-aurora-flats"
+      }
+    ],
+    "totalHouseholds": 405,
+    "totalSleighLoads": 10
+  }
+}

@@ -1,0 +1,4 @@
+/diagridio/dev-dashboard/releases/download/v0.0.32/diagrid-dev-dashboard_0.0.32_darwin_arm64.tar.gz 684545d151951771958b6e324c8f47d5fad42e2aae90de3377f77b0578213c29
+/dapr/dapr/releases/download/v1.19.3/daprd_darwin_arm64.tar.gz 98ad754f1e033e48012921d556bba1b8d531f8205f314df6ecfb616181a99339
+/dapr/dapr/releases/download/v1.19.3/scheduler_darwin_arm64.tar.gz 42a466d3319ede70a99f3ef967658d14f31fe16f17ddf98c3bf810d073d0f4c2
+/dapr/cli/releases/download/v1.19.1/dapr_darwin_arm64.tar.gz 1a66eea7cab81cfcf7131a5163f49307f3d480506b4822853d4b461fb1440f9b

@@ -1,0 +1,24 @@
+{
+  "instance_id": "pole01-1144da3ab",
+  "name": "letter_pipeline",
+  "runtime_status": "COMPLETED",
+  "created_at": "2026-12-27 15:36:46.940051",
+  "last_updated_at": "2026-12-27 15:36:47.019579",
+  "serialized_custom_status": null,
+  "input": {
+    "letterId": "L-0042",
+    "child": "Ada",
+    "text": "Dear Santa, I would like a Bicycle, a Chemistry Set and a puppy. Love, Ada"
+  },
+  "output": {
+    "child": "Ada",
+    "letterId": "L-0042",
+    "wishes": [
+      "BIK",
+      "CHM",
+      "PUP"
+    ],
+    "niceScore": 92,
+    "giftCode": "GIFT-BIK-0042"
+  }
+}

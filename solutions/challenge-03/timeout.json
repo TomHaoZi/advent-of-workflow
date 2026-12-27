@@ -1,0 +1,37 @@
+{
+  "instance_id": "pole03-984cc403c",
+  "name": "review",
+  "runtime_status": "COMPLETED",
+  "created_at": "2026-12-27 15:38:05.540485",
+  "last_updated_at": "2026-12-27 15:38:15.561527",
+  "serialized_custom_status": null,
+  "input": {
+    "childId": "C-104",
+    "child": "Bo",
+    "deeds": [
+      {
+        "deed": "shared sledge",
+        "points": 20
+      },
+      {
+        "deed": "fed reindeer",
+        "points": 15
+      },
+      {
+        "deed": "snowball at elf",
+        "points": -10
+      },
+      {
+        "deed": "tidied workshop",
+        "points": 25
+      }
+    ]
+  },
+  "output": {
+    "score": 50,
+    "band": "grey",
+    "verdict": "nice",
+    "decidedBy": "timeout",
+    "giftBudget": 100
+  }
+}

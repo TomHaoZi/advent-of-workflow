@@ -1,0 +1,28 @@
+{
+  "instance_id": "pole02-92238b1ec",
+  "name": "crate_manifest",
+  "runtime_status": "COMPLETED",
+  "created_at": "2026-12-27 15:38:03.887270",
+  "last_updated_at": "2026-12-27 15:38:05.034811",
+  "serialized_custom_status": null,
+  "input": {
+    "crateId": "CR-7",
+    "toys": [
+      "TRAIN",
+      "DOLL",
+      "KITE",
+      "ROBOT",
+      "YOYO",
+      "DRUM"
+    ]
+  },
+  "output": {
+    "crateId": "CR-7",
+    "count": 6,
+    "built": 5,
+    "defective": [
+      "YOYO"
+    ],
+    "totalWeightGrams": 5000
+  }
+}

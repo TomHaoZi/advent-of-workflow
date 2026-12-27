@@ -1,0 +1,24 @@
+{
+  "instance_id": "pole09-6fd8a0561",
+  "name": "route_v2",
+  "runtime_status": "COMPLETED",
+  "created_at": "2026-12-27 15:42:22.125171",
+  "last_updated_at": "2026-12-27 15:42:24.441616",
+  "serialized_input": "{\"routeId\": \"R-9\", \"regions\": [\"north\", \"east\"]}",
+  "serialized_custom_status": null,
+  "output": {
+    "version": "v2",
+    "routes": [
+      {
+        "region": "north",
+        "legs": 4
+      },
+      {
+        "region": "east",
+        "legs": 3
+      }
+    ],
+    "totalLegs": 7,
+    "airspace": "clear"
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "instance_id": "pole06-71401f14a",
+  "name": "inspect_bank",
+  "runtime_status": "COMPLETED",
+  "created_at": "2026-12-27 15:38:42.946251",
+  "last_updated_at": "2026-12-27 15:38:46.591868",
+  "serialized_custom_status": null,
+  "input": {
+    "bankId": "B-3",
+    "tubes": [
+      {
+        "tubeId": "T1",
+        "failFirst": 2
+      },
+      {
+        "tubeId": "T2",
+        "failFirst": 0
+      },
+      {
+        "tubeId": "T3",
+        "failFirst": 1
+      },
+      {
+        "tubeId": "T4",
+        "failFirst": 0
+      },
+      {
+        "tubeId": "T5",
+        "failFirst": 2
+      },
+      {
+        "tubeId": "T6",
+        "failFirst": 0
+      }
+    ],
+    "supplier": "closed"
+  },
+  "output": {
+    "tubes": [
+      {
+        "tubeId": "T1",
+        "attempts": 3
+      },
+      {
+        "tubeId": "T2",
+        "attempts": 1
+      },
+      {
+        "tubeId": "T3",
+        "attempts": 2
+      },
+      {
+        "tubeId": "T4",
+        "attempts": 1
+      },
+      {
+        "tubeId": "T5",
+        "attempts": 3
+      },
+      {
+        "tubeId": "T6",
+        "attempts": 1
+      }
+    ],
+    "worn": [
+      "T1",
+      "T3",
+      "T5"
+    ],
+    "wornCount": 3,
+    "totalAttempts": 11,
+    "replacement": {
+      "status": "failed",
+      "reason": "supplier closed"
+    }
+  }
+}

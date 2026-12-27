@@ -1,0 +1,1 @@
+daprd --app-id letter-station --resources-path components --dapr-listen-addresses 127.0.0.1 --dapr-http-port 36421 --dapr-grpc-port 36422 --dapr-internal-grpc-port 36423 --dapr-internal-grpc-listen-address 127.0.0.1 --enable-metrics=false --scheduler-host-address 127.0.0.1:36410 --config challenge-10/config.yaml

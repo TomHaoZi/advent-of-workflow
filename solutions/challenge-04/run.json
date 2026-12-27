@@ -1,0 +1,42 @@
+{
+  "instance_id": "pole04-090901f4a",
+  "name": "monitor",
+  "runtime_status": "COMPLETED",
+  "created_at": "2026-12-27 15:38:21.875554",
+  "last_updated_at": "2026-12-27 15:38:21.896287",
+  "serialized_custom_status": null,
+  "input": {
+    "reindeer": "Comet",
+    "cycle": 4,
+    "cycleBudget": 6,
+    "alerts": [
+      {
+        "cycle": 2,
+        "metric": "heartRate",
+        "value": 91
+      },
+      {
+        "cycle": 3,
+        "metric": "harnessTension",
+        "value": 455
+      }
+    ]
+  },
+  "output": {
+    "cyclesRun": 4,
+    "alerts": [
+      {
+        "cycle": 2,
+        "metric": "heartRate",
+        "value": 91
+      },
+      {
+        "cycle": 3,
+        "metric": "harnessTension",
+        "value": 455
+      }
+    ],
+    "alertCount": 2,
+    "status": "flight-ready"
+  }
+}

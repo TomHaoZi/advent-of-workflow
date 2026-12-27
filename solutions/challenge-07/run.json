@@ -1,0 +1,32 @@
+{
+  "instance_id": "pole07-02d660dcd",
+  "name": "book",
+  "runtime_status": "COMPLETED",
+  "created_at": "2026-12-27 15:38:46.959716",
+  "last_updated_at": "2026-12-27 15:38:50.166853",
+  "serialized_custom_status": null,
+  "input": {
+    "bookingId": "BK-12",
+    "toy": "TRAIN",
+    "quantity": 40,
+    "wrappingLine": "WL-2",
+    "sleighBay": "BAY-4",
+    "pilot": "Rudolph",
+    "pilotAvailable": false
+  },
+  "output": {
+    "status": "compensated",
+    "failedStep": "assign_pilot",
+    "completed": [
+      "reserve_stock",
+      "reserve_wrapping_line",
+      "reserve_sleigh_bay"
+    ],
+    "compensations": [
+      "release_sleigh_bay",
+      "release_wrapping_line",
+      "release_stock"
+    ],
+    "compensationsRun": 3
+  }
+}

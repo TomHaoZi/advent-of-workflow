@@ -1,0 +1,36 @@
+{
+  "instance_id": "pole11-54ef181a2",
+  "name": "shipment",
+  "runtime_status": "COMPLETED",
+  "created_at": "2026-12-27 15:43:08.525469",
+  "last_updated_at": "2026-12-27 15:43:19.209746",
+  "serialized_input": "{\"shipmentId\": \"SH-21\", \"toys\": [\"TRAIN\", \"DOLL\", \"KITE\"], \"colour\": \"red\"}",
+  "serialized_custom_status": "checked",
+  "output": {
+    "shipmentId": "SH-21",
+    "toys": [
+      {
+        "toy": "TRAIN",
+        "colour": "red",
+        "paintedBy": "southern-workshop",
+        "attempts": 1
+      },
+      {
+        "toy": "DOLL",
+        "colour": "red",
+        "paintedBy": "southern-workshop",
+        "attempts": 1
+      },
+      {
+        "toy": "KITE",
+        "colour": "red",
+        "paintedBy": "southern-workshop",
+        "attempts": 2
+      }
+    ],
+    "carrier": "polar-express",
+    "paintAttempts": 4,
+    "passed": true,
+    "checkedBy": "southern-workshop"
+  }
+}

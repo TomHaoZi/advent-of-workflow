@@ -1,0 +1,23 @@
+{
+  "instance_id": "pole09-499ae2674",
+  "name": "route_v1",
+  "runtime_status": "COMPLETED",
+  "created_at": "2026-12-27 15:42:19.872301",
+  "last_updated_at": "2026-12-27 15:42:23.245142",
+  "serialized_input": "{\"routeId\": \"R-9\", \"regions\": [\"north\", \"east\"]}",
+  "serialized_custom_status": null,
+  "output": {
+    "version": "v1",
+    "routes": [
+      {
+        "region": "north",
+        "legs": 4
+      },
+      {
+        "region": "east",
+        "legs": 3
+      }
+    ],
+    "totalLegs": 7
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "instance_id": "pole12-8e5c4429e",
+  "name": "christmas_eve",
+  "runtime_status": "COMPLETED",
+  "created_at": "2026-12-27 15:43:43.198982",
+  "last_updated_at": "2026-12-27 15:43:53.023238",
+  "serialized_input": "{\"launchId\": \"XMAS-EVE-26\", \"districts\": [{\"district\": \"north-ridge\", \"households\": 120}, {\"district\": \"glacier-bay\", \"households\": 75}, {\"district\": \"aurora-flats\", \"households\": 210}]}",
+  "serialized_custom_status": "launched",
+  "output": {
+    "launchId": "XMAS-EVE-26",
+    "districts": [
+      {
+        "district": "north-ridge",
+        "households": 120,
+        "sleighLoads": 3,
+        "manifestId": "MAN-north-ridge"
+      },
+      {
+        "district": "glacier-bay",
+        "households": 75,
+        "sleighLoads": 2,
+        "manifestId": "MAN-glacier-bay"
+      },
+      {
+        "district": "aurora-flats",
+        "households": 210,
+        "sleighLoads": 5,
+        "manifestId": "MAN-aurora-flats"
+      }
+    ],
+    "totalSleighLoads": 10,
+    "status": "launched",
+    "fuelKg": 900,
+    "fueledBy": "hangar"
+  }
+}

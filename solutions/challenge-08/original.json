@@ -1,0 +1,173 @@
+{
+  "instance_id": "pole08-f8785e81c",
+  "name": "mission",
+  "runtime_status": "COMPLETED",
+  "created_at": "2026-12-27 15:41:10.379525",
+  "last_updated_at": "2026-12-27 15:42:11.073831",
+  "serialized_input": "{\"missionId\": \"XMAS-26\", \"stages\": [\"fuel\", \"align-gyros\", \"warm-engines\"], \"holdSeconds\": 30}",
+  "serialized_custom_status": "launched",
+  "events": [
+    [
+      -1,
+      "WORKFLOW_STARTED",
+      null
+    ],
+    [
+      -1,
+      "EXECUTION_STARTED",
+      "mission"
+    ],
+    [
+      1,
+      "CHILD_WORKFLOW_INSTANCE_CREATED",
+      "stage"
+    ],
+    [
+      -1,
+      "WORKFLOW_STARTED",
+      null
+    ],
+    [
+      -1,
+      "CHILD_WORKFLOW_INSTANCE_COMPLETED",
+      null
+    ],
+    [
+      2,
+      "TIMER_CREATED",
+      null
+    ],
+    [
+      -1,
+      "WORKFLOW_STARTED",
+      null
+    ],
+    [
+      -1,
+      "EXECUTION_SUSPENDED",
+      null
+    ],
+    [
+      -1,
+      "WORKFLOW_STARTED",
+      null
+    ],
+    [
+      -1,
+      "EXECUTION_RESUMED",
+      null
+    ],
+    [
+      -1,
+      "WORKFLOW_STARTED",
+      null
+    ],
+    [
+      -1,
+      "TIMER_FIRED",
+      null
+    ],
+    [
+      3,
+      "CHILD_WORKFLOW_INSTANCE_CREATED",
+      "stage"
+    ],
+    [
+      -1,
+      "WORKFLOW_STARTED",
+      null
+    ],
+    [
+      -1,
+      "CHILD_WORKFLOW_INSTANCE_COMPLETED",
+      null
+    ],
+    [
+      4,
+      "TIMER_CREATED",
+      null
+    ],
+    [
+      -1,
+      "WORKFLOW_STARTED",
+      null
+    ],
+    [
+      -1,
+      "TIMER_FIRED",
+      null
+    ],
+    [
+      5,
+      "CHILD_WORKFLOW_INSTANCE_CREATED",
+      "stage"
+    ],
+    [
+      -1,
+      "WORKFLOW_STARTED",
+      null
+    ],
+    [
+      -1,
+      "CHILD_WORKFLOW_INSTANCE_COMPLETED",
+      null
+    ],
+    [
+      6,
+      "TIMER_CREATED",
+      null
+    ],
+    [
+      -1,
+      "WORKFLOW_STARTED",
+      null
+    ],
+    [
+      -1,
+      "EVENT_RAISED",
+      "go-no-go"
+    ],
+    [
+      7,
+      "CHILD_WORKFLOW_INSTANCE_CREATED",
+      "stage"
+    ],
+    [
+      -1,
+      "WORKFLOW_STARTED",
+      null
+    ],
+    [
+      -1,
+      "CHILD_WORKFLOW_INSTANCE_COMPLETED",
+      null
+    ],
+    [
+      8,
+      "EXECUTION_COMPLETED",
+      null
+    ]
+  ],
+  "output": {
+    "stages": [
+      {
+        "stage": "fuel",
+        "status": "complete"
+      },
+      {
+        "stage": "align-gyros",
+        "status": "complete"
+      },
+      {
+        "stage": "warm-engines",
+        "status": "complete"
+      },
+      {
+        "stage": "ignite",
+        "status": "complete"
+      }
+    ],
+    "status": "launched",
+    "stagesCompleted": 4
+  }
+}
